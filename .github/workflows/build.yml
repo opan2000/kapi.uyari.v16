@@ -56,8 +56,8 @@ jobs:
                   applicationId "com.orneksirket.kapiuyari"
                   minSdk 24
                   targetSdk 33
-                  versionCode 19
-                  versionName "3.9"
+                  versionCode 20
+                  versionName "4.0"
               }
               compileOptions {
                   sourceCompatibility JavaVersion.VERSION_17
@@ -323,8 +323,7 @@ jobs:
                   }
 
                   val bilgi = TextView(this).apply {
-                      text = "Alfa Romeo 147 - 5 Kapı USB Uyarı
-          1. Adım iznini açın, ardından 2. Adım ile servisi başlatın."
+                      text = "Alfa Romeo 147 - 5 Kapı USB Uyarı - Adım 1 iznini açıp Adım 2 servisini başlatın."
                       textSize = 16f
                       setPadding(0, 0, 0, 30)
                   }
@@ -669,5 +668,5 @@ jobs:
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: Alfa147-KapiUyari-3D-1.5x-v19
+          name: Alfa147-KapiUyari-3D-1.5x-v20
           path: app/build/outputs/apk/debug/app-debug.apk
